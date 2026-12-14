@@ -2,13 +2,14 @@
 
 🎓 Systems Analysis and Development student
 
-🐍 Transitioning into **Python / Backend Development**
+🧪 Building my path into **Software Quality Assurance (QA)**, currently studying test automation
 
-💼 8+ years of experience in operations and analysis, now applied to learning software development
+🔐 Also studying **cybersecurity** fundamentals
+
+💼 8+ years of experience in operations and analysis
 
 🌎 Fluent in English
 
-**Currently working with:**
-`Python` `FastAPI` `SQL` `Git`
+**Background:** `Python` `FastAPI` `SQL` `React` `Git`
 
 📫 Reach out: [LinkedIn](https://www.linkedin.com/in/thiagorodrigues361/)
